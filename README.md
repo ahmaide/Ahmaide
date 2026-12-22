@@ -1,24 +1,28 @@
-<h1 align="center">Hi 👋, I'm Ahmaide Awawda</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmaide&label=Profile%20views&color=0e75b6&style=flat" alt="ahmaide" /> </p>
+# Hi, I'm Ahmaide Awawda
 
-- 🔭 I’m currently working on **Developing my skills as a Full Stack Developer**
+Software engineer with an M.Sc. in Computer Science from the University of New Mexico (2026). I lead operations at an Amazon Robotics fulfillment center, and I build software across backend services, embedded systems, and GPU-accelerated machine learning.
 
-- 🌱 I’m currently learning **Cloud Computing**
+**Open to** software engineering, embedded, and robotics roles. U.S. citizen, open to relocation.
 
-- 👨‍💻 I'm interested in **Artificial Intelligence**
+### Featured projects
 
-- 📫 How to reach me: **ahmaidyt@gmail.com**
+| Project | What it is | Stack |
+|---|---|---|
+| [GPU-Accelerated Earthquake Detection](https://github.com/ahmaide/CWT-Optimized) | Wavelet pipeline over 1.1 TB of fiber-optic seismic data, 6x faster end to end | Python, CuPy/CUDA, YOLOv11 |
+| [Ray-Traced 3D Chess](https://ahmaide.github.io/CS512-Ahmaide-Bethany.github.io/) | Browser chess game with 32 ray-traced glass pieces ([live demo](https://ahmaide.github.io/CS512-Ahmaide-Bethany.github.io/)) | JavaScript, WebGL, GLSL |
+| [Farm Supervisor](https://github.com/ahmaide/Farm-Supervisor-Multi-Service-Recommendation-System-Mobile-Application) | Android app on Django and Spring Boot microservices with an NLP recommender | Java, Python, PostgreSQL, MongoDB |
+| [Spring Boot Microservices](https://github.com/ahmaide/springboot-backend-internship) | API gateway, JWT auth, and 40+ JUnit tests from my backend internship | Java, Spring Cloud, MySQL, MongoDB |
+| [Multicycle RISC Processor](https://github.com/ahmaide/Computer-Architecture-Projects) | 15-instruction processor with an FSM control unit and testbenches | Verilog |
+| [MicroMouse Robot](https://github.com/ahmaide/MicroMouse-MazeSolving-Arduino-Robot) | Autonomous maze-solving robot using flood fill | Arduino C++ |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ahmaide0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ahmaide0" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ahmaide-awawdah-57b220208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmaide awawdah" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/ahmaidyt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="ahmaidyt" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/ahmaide" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="ahmaide" height="30" width="40" /></a>
-<a href="https://discord.gg/#6463" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="#6463" height="30" width="40" /></a>
-</p>
+### Tech
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+- **Languages:** Python, Java, C, C++, JavaScript, TypeScript, SQL, Verilog
+- **Backend and cloud:** Spring Boot, Django, Node.js, REST APIs, Docker, AWS (Lambda, API Gateway, DynamoDB, S3, EC2)
+- **AI and ML:** PyTorch, YOLO, CUDA, Scikit-learn, LLM evaluation
+- **Embedded:** UART, I2C, SPI, CAN, Raspberry Pi, ESP8266, hardware-in-the-loop testing with Pytest
+- **Certification:** AWS Certified Cloud Practitioner
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmaide&show_icons=true&locale=en&layout=compact" alt="ahmaide" /></p>
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/ahmaide-awawda-57b220208/) · [Portfolio](https://ahmaide.github.io) · ahmaidyt@gmail.com · [Codeforces](https://codeforces.com/profile/ahmaide)
