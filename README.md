@@ -1,18 +1,16 @@
 <h1 align="center">Hi 👋, I'm Ahmaide Awawda</h1>
-<h3 align="center">🤖 Software Engineer · ⚡ Embedded Systems · 🧠 GPU-Accelerated ML</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmaide-awawda-57b220208/" target="blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" width="40"/></a>&nbsp;
-  <a href="mailto:ahmaidyt@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40" width="40"/></a>&nbsp;
-  <a href="https://codeforces.com/profile/ahmaide" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" height="40" width="40"/></a>
+  <a href="https://www.linkedin.com/in/ahmaide-awawda-57b220208/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="40"/></a>&nbsp;&nbsp;
+  <a href="mailto:ahmaidyt@gmail.com"><img src="https://api.iconify.design/logos/google-gmail.svg" alt="Email" height="40" width="40"/></a>&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/ahmaide" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" height="40" width="40"/></a>&nbsp;&nbsp;
+  <a href="https://ahmaide.github.io" target="blank"><img src="https://api.iconify.design/mdi/web.svg?color=%230e75b6" alt="Portfolio" height="40" width="40"/></a>
 </p>
-<p align="center">🌐 <a href="https://ahmaide.github.io">ahmaide.github.io</a> &nbsp;·&nbsp; 💼 <a href="https://www.linkedin.com/in/ahmaide-awawda-57b220208/">LinkedIn</a> &nbsp;·&nbsp; 📫 <a href="mailto:ahmaidyt@gmail.com">ahmaidyt@gmail.com</a></p>
 
 ### 👨‍💻 About Me
 
 - 🎓 M.Sc. in Computer Science, University of New Mexico (2026)
 - 🏭 Leading operations at an Amazon Robotics fulfillment center
-- 🛠️ Building backend services, embedded systems, and GPU-accelerated ML
+- 🛠️ Building backend services, embedded systems, and ML pipelines
 - 🔭 Open to software engineering, embedded, and robotics roles
 - 📍 U.S. citizen, open to relocation
 - 🏅 AWS Certified Cloud Practitioner
